@@ -1,0 +1,13 @@
+{
+  "name": "澄沐簽約案管理",
+  "short_name": "簽約案管理",
+  "description": "澄沐簽約案管理儀表板 — 案件追蹤、統計、同步",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F5F3FF",
+  "theme_color": "#6C5CE7",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
