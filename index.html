@@ -366,15 +366,23 @@ const STATUSES = ['待簽約','執行中','已結案','暫停'];
 
 const SEED_DATA = [
   { caseId:'CM-P0001', plant:'SBK-113-01', client:'星元電力股份有限公司', name:'營運管理系統功能優化', amount:21000, start:'2024-10-28', end:'2024-11-05', status:'已結案' },
-  { caseId:'CM-P0002', plant:'SE-114-01', client:'星能電力股份有限公司', name:'彰濱電廠114年度營運管理暨廠區巡檢系統維護工作委外案', amount:697410, start:'2025-02-03', end:'2026-02-03', status:'已結案' },
-  { caseId:'CM-P0003', plant:'SBK-114-01', client:'星元電力股份有限公司', name:'彰濱電廠114年度營運管理暨廠區巡檢系統維護工作委外案', amount:577080, start:'2025-06-01', end:'2026-06-01', status:'執行中' },
+  { caseId:'CM-P0002', plant:'SE-114-01', client:'星能電力股份有限公司', name:'彰濱電廠114年度營運管理暨廠區巡檢系統維護工作委外案', amount:697412, start:'2025-02-03', end:'2026-02-03', status:'已結案' },
+  { caseId:'CM-P0003', plant:'SBK-114-01', client:'星元電力股份有限公司', name:'彰濱電廠114年度營運管理暨廠區巡檢系統維護工作委外案', amount:577080, start:'2025-06-01', end:'2026-06-01', status:'已結案' },
   { caseId:'CM-P0004', plant:'NARI-114-01', client:'國家原子能科技研究院', name:'國原院低放廢棄物分類系統建置', amount:294000, start:'2025-06-12', end:'2025-11-30', status:'已結案' },
   { caseId:'CM-P0005', plant:'SE-114-02', client:'星能電力股份有限公司', name:'彰濱電廠營運管理系統114年度所需新增項目服務案', amount:80325, start:'2025-06-23', end:'2025-07-11', status:'已結案' },
-  { caseId:'CM-P0006', plant:'SBK-114-02', client:'星元電力股份有限公司', name:'新營運系統請款作業規則優化', amount:3456, start:'2025-07-07', end:'2025-07-08', status:'已結案' },
+  { caseId:'CM-P0006', plant:'SBK-114-02', client:'星元電力股份有限公司', name:'新營運系統請款作業規則優化', amount:3465, start:'2025-07-07', end:'2025-07-08', status:'已結案' },
   { caseId:'CM-P0007', plant:'SBK-114-03', client:'星元電力股份有限公司', name:'行管部電子簽核流程異動', amount:13650, start:'2025-07-20', end:'2025-07-29', status:'已結案' },
   { caseId:'CM-P0008', plant:'SE-114-03', client:'星能電力股份有限公司', name:'彰濱電廠營運管理系統新增項目服務案', amount:28875, start:'2025-12-15', end:'2025-12-31', status:'已結案' },
   { caseId:'CM-P0009', plant:'SE-114-04', client:'星能電力股份有限公司', name:'彰濱電廠營運管理系統新增保密協議服務案', amount:6825, start:'2025-12-18', end:'2025-12-18', status:'已結案' },
   { caseId:'CM-P0010', plant:'SE-113-01', client:'星能電力股份有限公司', name:'彰濱電廠營運管理系統historial資料建置', amount:15000, start:'2024-05-01', end:'2024-05-31', status:'已結案' },
+  { caseId:'CM-P0011', plant:'SBK-115-01', client:'星元電力股份有限公司', name:'附件上傳介面及權限優化更新', amount:10500, start:'2026-01-01', end:'2026-01-15', status:'已結案' },
+  { caseId:'CM-P0012', plant:'SE-115-01', client:'星能電力股份有限公司', name:'彰濱電廠115年度營運管理暨廠區巡檢系統維護工作委外案', amount:721350, start:'2026-03-01', end:'', status:'執行中' },
+  { caseId:'CM-P0013', plant:'SE-115-02', client:'星能電力股份有限公司', name:'彰濱電廠營運管理系統修改簽核流程', amount:18900, start:'2026-04-01', end:'2026-06-01', status:'已結案' },
+  { caseId:'CM-P0014', plant:'SBK-115-02', client:'星元電力股份有限公司', name:'基本運維(新年度續約:確保系統運作+DB/附件完整)', amount:577080, start:'2026-05-01', end:'', status:'執行中' },
+  { caseId:'CM-P0015', plant:'SBK-115-03', client:'星元電力股份有限公司', name:'採購安衛環規範(P-PD-0-01)改善發包', amount:21000, start:'2026-05-01', end:'2026-06-08', status:'已結案' },
+  { caseId:'CM-P0016', plant:'SE-115-03', client:'星能電力股份有限公司', name:'營運管理系統採購作業新增開標底價密碼控管流程委外案', amount:99750, start:'2026-05-01', end:'', status:'執行中' },
+  { caseId:'CM-P0017', plant:'SBK-115-04', client:'星元電力股份有限公司', name:'定期保養新增熱機主管審核+雙主管邏輯防護修正', amount:73500, start:'2026-06-01', end:'', status:'執行中' },
+  { caseId:'CM-P0018', plant:'SE-115-04', client:'星能電力股份有限公司', name:'營運管理系統採購作業功能優化及權限擴充委外案', amount:49875, start:'2026-06-01', end:'', status:'執行中' },
 ];
 
 let cases = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
